@@ -1,0 +1,11 @@
+# EXAMPLE TEMPLATE ONLY; rename to CITATION.cff ONLY after author/DOI approval.
+# GitHub does not use this as a software citation until renamed to CITATION.cff.
+cff-version: 1.2.0
+message: "Please cite the software and the associated article when using this code."
+title: "Hurt proneness: analysis code"
+type: software
+authors:
+  - family-names: "REPLACE_AFTER_APPROVAL"
+    given-names: "REPLACE_AFTER_APPROVAL"
+version: "1.0.0"
+# Add DOI and date-released after the archive release exists.

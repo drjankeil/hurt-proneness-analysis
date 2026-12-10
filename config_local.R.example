@@ -1,0 +1,9 @@
+# PUBLIC TEMPLATE ONLY (no actual confidential filenames or paths).
+# Copy to a private, ignored config_local.R if authorized to use restricted data.
+# Input files must have publication-neutral column names as documented in README,
+# OR config_local.R must define a confidential column_rename_map mapping original
+# source columns to the neutral names. Never commit the private mapping.
+data_dir <- "PATH_TO_AUTHORIZED_RESTRICTED_DATA"
+input_files <- c(main="main_data.xlsx", mi1="source_1.xlsx", mi2="source_2.xlsx",
+                 mi3="source_3.xlsx", mc1="source_4.xlsx", mc3="source_5.xlsx",
+                 ci3="source_6.xlsx")
