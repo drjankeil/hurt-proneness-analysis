@@ -1,5 +1,7 @@
-# License and rights — decision pending
+# License and citation policy
 
-**No software license has been approved or granted in this repository.** Copyright and database rights are not determined by the fact that code is visible. Before publishing, the authorized rights holders should choose whether/how they want others to reuse this research code, potentially after discussing the employer/institution's policies and coauthor contributions. Examples of widely used software licenses include MIT and BSD-3-Clause, but **do not adopt one without authorization**.
+The code is distributed under the MIT License, provided as `LICENSE`. The repository does **not** license or disclose the restricted AMIS research data or the private original-to-neutral schema adapter.
 
-Once selected, add its unmodified canonical license text as `LICENSE` and document any third-party components requiring special attribution. Retain the study's privacy and data-access requirements separately. If the team prefers viewable code without explicit reuse rights, document that choice instead; note that public GitHub visibility is not itself a license.
+MIT permits broad reuse while requiring the copyright and license notice to be retained in copies or substantial portions of the software. It does **not** legally require people to cite the associated research publication. For scientific reuse, the maintainers request citation of the associated paper after publication, and offer `CITATION.cff` for direct software citation in the meantime.
+
+The maintainer is responsible for ensuring they are entitled to apply the license to any contributions and third-party material. Making the repository private now does not require making it public during double-anonymous review.

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software; for scientific use, also cite the associated research article once published."
+title: "Hurt proneness: reproducible analysis scripts"
+type: software
+authors:
+  - family-names: Keil
+    given-names: Jan
+repository-code: "https://github.com/a-janitor/hurt-proneness-analysis"
+license: MIT
+version: "0.5.0"
+abstract: "R analysis scripts for hurt proneness, childhood maltreatment, and psychiatric symptoms; underlying study data are restricted."

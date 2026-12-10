@@ -1,21 +1,20 @@
-# Release checklist — v05 (NOT publicly approved)
+# Release checklist — v05 (validated code; repository remains private)
 
-## Automated and computational checks
+## Completed
 
-- [x] v04 full run completed on protected data; all 9 aggregate checks passed.
-- [x] v02 and v04 nine-check reports have equal observed numbers.
-- [x] v05 assembled from v04 with archived diffs/checksums.
-- [ ] On a fresh R session, run `source("00_check_syntax.R")` (no data required).
-- [ ] Run `source("00_check_repository_safety.R")`, then inspect its output and review all text files manually.
-- [ ] Run v05 on authorized restricted data and confirm 9/9 results.
-- [ ] Compare all generated v05 tables/figures with the v04 reference and investigate all discrepancies.
-- [ ] Generate/review `SOFTWARE_CITATIONS.md` from `tools/generate_software_citations.R`.
+- [x] Local v02 reference run completed and its tables/figures compared with prior outputs.
+- [x] Neutral-column v04 run completed; nine numerical checks passed.
+- [x] v05 full run completed on restricted data; nine numerical checks passed.
+- [x] v05 compared with v04: 4 CSV byte-identical, 5 DOCX bodies equivalent, 4 images byte-identical.
+- [x] Public scripts use neutral column names; the private config and source mapping remain outside the repository.
+- [x] MIT software license added and software citation metadata prepared.
 
-## Data protection and publication governance
+## Before public release or reviewer sharing
 
-- [ ] Obtain study custodian / institutional approval for the public code, neutral schema and contextual metadata.
-- [ ] Decide software license; confirm rights of all contributors/owners. A software license is **not yet granted**.
-- [ ] Decide whether author identities may be disclosed during peer review. Configure GitHub username, commit authors, `CITATION.cff` and DOI accordingly.
-- [ ] Start a **new empty repository**; stage **only this public directory**; inspect `git status --short`, `git diff --cached --name-only` and the commit history.
-- [ ] Ensure original participant-level data, private configs and historical internal source exports are excluded from **all** commits, not just ignored in the working tree.
-- [ ] Create an immutable versioned release; archive a DOI copy (e.g. Zenodo) after approval. Update manuscript with confirmed DOI.
+- [ ] Review `git ls-files` and the full Git history for inadvertently tracked private configuration, internal names, source data or outputs. A clean `.gitignore` is not a history audit.
+- [ ] Run `source("00_check_repository_safety.R")` on the final public repository and inspect its findings manually; automated scans are heuristic only.
+- [ ] Confirm `SOFTWARE_CITATIONS.md` is present and references have been reviewed.
+- [ ] Verify `CITATION.cff` authorship and add finalized article bibliographic metadata only when the paper is published or accepted and details are known.
+- [ ] Resolve journal anonymous-review requirements before sharing a GitHub URL (repository owner, commit metadata, copyright notice and CFF identify the author).
+- [ ] Decide timing of public visibility and optional Zenodo DOI archive; do not make public merely to provide access for anonymous reviewers.
+- [ ] Once public, publish a versioned immutable release and retain the corresponding code/archive DOI in the paper.
