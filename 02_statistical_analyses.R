@@ -1062,9 +1062,3 @@ indirect_female <- run_gender_indirect(
 
 summary(indirect_male)
 summary(indirect_female)
-
-
-# ------------------------------------------------------------------------
-# ---------------- PUBLICATION TABLES AND FIGURES -----------------------
-# ------------------------------------------------------------------------
-

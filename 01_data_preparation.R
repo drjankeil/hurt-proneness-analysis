@@ -943,7 +943,6 @@ sdq_alpha <- psych::alpha(
 sdq_alpha$total
 sdq_alpha$feldt
 range(sdq_alpha$alpha.drop$raw_alpha, na.rm = TRUE)
-## ---- Hurt-Proneness Scale reliability (Cronbach's alpha) -------------------
 
 ## ---- Hurt-proneness composite reliability --------------------------
 
